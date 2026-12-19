@@ -1,0 +1,142 @@
+
+cff-version: 1.2.0
+message: >-
+  If you use, reference, evaluate, or otherwise acknowledge the OSCA™
+  (Omni-Sovereign Control Architecture) software and its associated
+  intellectual property materials, please cite this specific consolidated
+  portfolio release using the citation information provided below.
+  Citation does not grant any licence or authorization to commercially
+  exploit protected OSCA™ materials. Separate written commercial
+  authorization is required where applicable.
+
+title: >-
+  OSCA™ (Omni-Sovereign Control Architecture):
+  Consolidated Commercial Intellectual Property Portfolio
+  and Proprietary Reference Software Releases
+
+type: software
+
+authors:
+  - family-names: Mazumdar
+    given-names: Bidyut
+    orcid: 'https://orcid.org/0009-0007-5615-3558'
+
+version: '3.2.0'
+
+date-released: '2026-12-06'
+
+doi: '10.5281/zenodo.24886373'
+
+url: 'https://doi.org/10.5281/zenodo.24886373'
+
+repository-code: 'https://github.com/BidyutMazumdar/OSCA'
+
+identifiers:
+  - type: doi
+    value: '10.5281/zenodo.19258661'
+    description: >-
+      All-versions concept DOI identifying the OSCA™
+      publication family and its latest available version.
+
+abstract: >-
+  OSCA™ (Omni-Sovereign Control Architecture) is a consolidated
+  proprietary commercial intellectual property portfolio and
+  reference-software collection developed by Bidyut Mazumdar.
+
+  Portfolio Version 3.2.0 consolidates three separately versioned
+  and technically differentiated releases: OSCA™ V3.0.0,
+  establishing the mathematical core and formal specification;
+  OSCA™ V3.1.1, extending the computational control and
+  verification system; and OSCA™ V3.2.0, extending the portfolio
+  into distributed sovereign control and licensing-related
+  computational architecture.
+
+  The portfolio encompasses mathematical formulations, bounded
+  numerical normalization, weighted aggregation, risk-adjusted
+  computation, variance and sensitivity calculations, numerical
+  input validation, temporal analytics, reproducibility digest
+  generation, regression comparison, distributed contribution
+  aggregation, duplicate-contribution suppression, missing-node
+  handling, tenant-scoped reference computation, policy-based
+  decision evaluation, scenario comparison, state-transition
+  reference calculations, entitlement-scope assessment, and
+  contract-parameterized royalty measurement.
+
+  The consolidated archival collection includes formal technical
+  specifications, Markdown and LaTeX source materials, Python
+  reference implementations, executable unit-test suites,
+  protocol and interface documentation, technical registers,
+  citation metadata, SHA-256 integrity manifests, file inventories,
+  and associated verification and intellectual property records.
+
+  The accompanying verification documentation reports 73 distinct
+  unit tests and 730 recorded test executions across ten execution
+  rounds for each of the three included release suites. Additional
+  archival verification records report successful checks of the
+  supplied ZIP integrity, SHA-256 manifests, JSON documents,
+  citation metadata, and consolidated extraction procedures.
+  These results are limited to the documented verification scope
+  and do not constitute independent security certification,
+  external mathematical validation, comprehensive penetration
+  testing, regulatory approval, or production deployment.
+
+  OSCA™ is classified as proprietary commercial intellectual
+  property and proprietary reference software. It is not published
+  as an open-source software release, unrestricted research
+  framework, or public commercial licensing grant. Original
+  protected materials remain subject to applicable ownership,
+  provenance, intellectual property rights, and third-party
+  licensing conditions. Commercial reproduction, adaptation,
+  integration, redistribution, sublicensing, and other commercial
+  exploitation require separate written authorization where
+  legally required.
+
+  This citation identifies the specific consolidated OSCA™
+  Version 3.2.0 publication. The associated concept DOI identifies
+  the broader version family.
+
+keywords:
+  - OSCA
+  - Omni-Sovereign Control Architecture
+  - Commercial Intellectual Property
+  - Proprietary Software
+  - Reference Software
+  - Mathematical Architecture
+  - Computational Control
+  - Distributed Control Architecture
+  - Sovereign Control
+  - Numerical Computation
+  - Computational Verification
+  - Reproducibility
+  - Risk-Adjusted Computation
+  - Distributed Contribution Aggregation
+  - Policy-Based Decision Evaluation
+  - Tenant-Scoped Computation
+  - Entitlement Assessment
+  - Contract-Parameterized Royalty Measurement
+  - Intellectual Property Licensing
+  - Software Integrity
+  - SHA-256 Verification
+
+references:
+  - type: software
+    authors:
+      - family-names: Mazumdar
+        given-names: Bidyut
+    title: >-
+      OSCA™ (Omni-Sovereign Control Architecture):
+      Previous Published Software Release
+    year: 2026
+    doi: '10.5281/zenodo.21332313'
+    url: 'https://doi.org/10.5281/zenodo.21332313'
+
+  - type: software
+    authors:
+      - family-names: Mazumdar
+        given-names: Bidyut
+    title: >-
+      OSCA™ (Omni-Sovereign Control Architecture):
+      Original Published Release
+    year: 2026
+    doi: '10.5281/zenodo.19258662'
+    url: 'https://doi.org/10.5281/zenodo.19258662'
